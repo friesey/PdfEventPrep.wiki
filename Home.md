@@ -1,10 +1,12 @@
 Welcome to the PdfEventPrep wiki!
 
-## Performancetest
+## Performance Test
 ### PdfHeaderChecker
 
-6th august 2014: start 14.31, program ends 14:38 (7 minutes)
-9045 files (sais windows) from 412 folders were examined, size: 4,13 GB
+*  6th august 2014
+*  start 14.31, program ends 14:38 (7 minutes)
+*  9045 files (sais windows) from 412 folders were examined, 
+*  folder size: 4,13 GB
 
 Has not crashed.
 
