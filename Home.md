@@ -36,5 +36,13 @@ Has not crashed.
 * PDF Encrypted files: 	153
 * PDF files too big:	9
 
+##### 3rd test
+* PDF Header missing: 	42582
+* PDF Header: 		11762
+* PDF/A-files:		1750
+* PDF Standard files: 	9549
+* PDF Encrypted files: 	461
+* PDF files too big:	14
+
 ##### Comment
 Adding up these numbers shows that some things could be improved, as some files do not show up in this statistic at all and other show up in more than one categorie. A disjunct statistic would be better. The design will be adjusted to asure this.
