@@ -46,3 +46,7 @@ Has not crashed.
 
 ##### Comment
 Adding up these numbers shows that some things could be improved, as some files do not show up in this statistic at all and other show up in more than one categorie. A disjunct statistic would be better. The design will be adjusted to asure this.
+
+### PdfCreationSoftwareDetective
+
+I have created and "easy-PDF" folder just to test performance. All difficult PDF files were removed, remaining 7223 PDF files which do not cause any errors (as the program part "PdfCreationSoftwareDetective" is not error-prone yet.
