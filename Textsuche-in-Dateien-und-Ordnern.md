@@ -7,12 +7,12 @@ Es ist angedacht, das in naher Zukunft zu verändern.
 # Ausgabe
 Die XML-Datei ist am besten in Firefox (GoogleChrome ist vermutlich auch möglich) zu öffnen. Durch die automatisch durch das Programm erstellte XSLT-Datei wird das Ergebnis in drei Tabellen dargestellt.
 
-Tabelle 1: Textsuche## 
+## Tabelle 1: Textsuche
 
-Tabelle 2: Durchsuchte Dateien## 
+## Tabelle 2: Durchsuchte Dateien
 
-Tabelle 3: Ergebnis der Textsuche## 
+## Tabelle 3: Ergebnis der Textsuche
 
-Grenzen# 
+# Grenzen
 Zurzeit wird die XML-Datei immer im durchsuchten Ordner (oder in dem Ordner, in dem die durchsuchte Datei liegt) und sie heißt stets "ErgebnisTextSuche". Wird mehrfach im gleichen Ordner gesucht, wird die Datei immer überschrieben. Um das zu verhindern, müsste die bereits vorhandene Datei vor dem erneuten Starten des Programm umbenannt oder in einen anderen Ordner verschoben werden.
 
