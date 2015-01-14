@@ -21,6 +21,8 @@ Eigentlich reicht die Tabelle 2 für das Weitersuchen, da man mit der Volltextsu
 <Seitenzahl>6</Seitenzahl>
 <GanzeZeile>? JPEG2000 images (Modified Master) </GanzeZeile>`
 
+Es war geplant, auch die detaillierteren Ergebnisse mittels des Stylesheets in einer übersichtlicheren Form im Browser darstellen zu können. Es ist aber recht oft so, dass der Text in der gefunden Zeile selber mit eckigen Klammern und anderen Sonderzeichen arbeitet, was zu Verarbeitungsfehlern beim Anzeigen der Datei im Browser führt. 
+
 
 # Grenzen
 Zurzeit wird die XML-Datei immer im durchsuchten Ordner (oder in dem Ordner, in dem die durchsuchte Datei liegt) und sie heißt stets "ErgebnisTextSuche". Wird mehrfach im gleichen Ordner gesucht, wird die Datei immer überschrieben. Um das zu verhindern, müsste die bereits vorhandene Datei vor dem erneuten Starten des Programm umbenannt oder in einen anderen Ordner verschoben werden.
