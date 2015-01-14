@@ -8,11 +8,10 @@ Es ist angedacht, das in naher Zukunft zu verändern.
 Die XML-Datei ist am besten in Firefox (GoogleChrome ist vermutlich auch möglich) zu öffnen. Durch die automatisch durch das Programm erstellte XSLT-Datei wird das Ergebnis in drei Tabellen dargestellt.
 
 ## Tabelle 1: Textsuche
-![Beispiel für Tabelle 1]
-[Beispiel für Tabelle 1](https://www.dropbox.com/lightbox/home/Public)
+[Beispiel für Tabelle 1](https://dl-web.dropbox.com/get/Public/BeispielTabelle%201.jpg?_subject_uid=53902832&w=AAAVhvjSCRHN0FlPKgZ_0pJu-GPv2soQ1ysjV6mLr3WxHg)
 
 ## Tabelle 2: Durchsuchte Dateien
-![Beispiel für Tabelle 2](https://www.dropbox.com/lightbox/home/Public)
+[Beispiel für Tabelle 2](https://dl-web.dropbox.com/get/Public/Beispiel%20Tabelle%202.jpg?_subject_uid=53902832&w=AAByGX4uCtJhMVBx9Xt9ucTds0F45fHWVR8vBUd0FWlLAg)
 
 ## Tabelle 3: Ergebnis der Textsuche
 
