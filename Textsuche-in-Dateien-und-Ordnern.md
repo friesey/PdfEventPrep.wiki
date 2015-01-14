@@ -1,0 +1,18 @@
+# Ziel des Programms
+Der Grund für die Erstellung des Programms ist, rasch auch ordnerweise viele Dateien auf einmal nach einem bestimmten Text durchsuchen zu können und eine gescheite Ausgabe der Ergebnisse zu haben.
+Die Suche für einzelne Dateien wurde in dem Programm nur deswegen auch verwirklicht, da es für einige Anwendungsfälle notwendig war, rasch zählen zu können, wie häufig ein bestimmter Text in der Datei insgesamt vorhanden ist. Da für diese Anwendungsfälle in der Regel keine XML-Ausgabe mit XSLT-Stylesheet usw. notwendig ist, sondern die Antwort einfach nur rasch und unkompliziert erfolgen soll, gibt das Programm nach dem erfolgreichen Laufen immer in einer Textbox die Information aus, wie oft der Text ingesamt gefunden wurde.
+Da die Ergebnisdateien sonst zu groß werden und nicht mehr angezeigt werden können, hört sie derzeit allerdings bei 50 auf zu zählen und bricht ab. Die ersten 50 Ergebnisse werden weiterhin angezeigt.
+Es ist angedacht, das in naher Zukunft zu verändern. 
+
+# Ausgabe
+Die XML-Datei ist am besten in Firefox (GoogleChrome ist vermutlich auch möglich) zu öffnen. Durch die automatisch durch das Programm erstellte XSLT-Datei wird das Ergebnis in drei Tabellen dargestellt.
+
+Tabelle 1: Textsuche## 
+
+Tabelle 2: Durchsuchte Dateien## 
+
+Tabelle 3: Ergebnis der Textsuche## 
+
+Grenzen# 
+Zurzeit wird die XML-Datei immer im durchsuchten Ordner (oder in dem Ordner, in dem die durchsuchte Datei liegt) und sie heißt stets "ErgebnisTextSuche". Wird mehrfach im gleichen Ordner gesucht, wird die Datei immer überschrieben. Um das zu verhindern, müsste die bereits vorhandene Datei vor dem erneuten Starten des Programm umbenannt oder in einen anderen Ordner verschoben werden.
+
